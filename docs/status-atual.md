@@ -134,8 +134,10 @@ e no adesivo da caminhonete) em vez de pedir material impresso com "M & J Masonr
 
 ### 🔜 Próximos passos (aguardando o cliente, depois o Google)
 
-0. **Renomear o perfil** em business.google.com (`mj_candidos@outlook.com`) → Editar perfil → Nome
-   da empresa → `M&J Candido's` (feito pelo Ed, login do cliente)
+0. ~~Renomear o perfil~~ ✅ **feito em 18/12** — nome agora `M&J Candido's` (salvo pelo painel "minha
+   empresa" na busca do Google, conta `mj_candidos@outlook.com`; aceito sem análise extra, ainda
+   "não visível publicamente"). ⚠️ A **descrição** ainda começa com "M & J Masonry is a family-owned…"
+   — decidir se troca também
 1. **Cliente grava vídeo novo** (20–30 s, uma gravação só): placa da rua → placa "M&J CANDIDO'S" →
    ferramentas → abrir a caminhonete. Repassar via mensagem
 2. Fazer login em business.google.com (`mj_candidos@outlook.com`) → Fazer verificação → reinformar o
