@@ -123,6 +123,11 @@ carrinho de mão, lâmina de neve, caminhonete sem marca e a casa/rua de relance
 Não atende o requisito 2: o perfil está cadastrado como "M & J Masonry" e não existe nada impresso
 com esse nome.
 
+Às 18:10 ele mandou mais 2 vídeos (mesma gravação, 7,8 s, um em qualidade maior): começa na rua
+(sem placa de rua), passa pela casa e termina na placa "M&J CANDIDO'S" + ferramentas. Melhor que o
+primeiro, mas curto e sem abrir a caminhonete. Mensagem pedindo o vídeo novo de 20–30 s enviada
+pelo WhatsApp em 18/12 20:40. Vídeos guardados em `~/Projetos/mjmasonry-gbp-video/`.
+
 **Decisão do Ed (17/12):** renomear o perfil GBP para **"M&J Candido's"** (exatamente como na placa
 e no adesivo da caminhonete) em vez de pedir material impresso com "M & J Masonry". Site e domínio
 (`mjmasonryma.com`) continuam como estão.
