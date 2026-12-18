@@ -1,8 +1,8 @@
 ---
 type: Project
-description: "Fase: Entrega 3 no ar desde 06/08 (lightbox + depoimentos), revisão geral final concluída em 17/08 | Entrega 2: verificação SMS falhou (checado 12/09), tentando por vídeo agora | $800 recebidos até 22/08 (meses 1-4)"
+description: "Fase: Entrega 3 no ar desde 06/08 (lightbox + depoimentos), revisão geral final concluída em 17/08 | Entrega 2: vídeo do cliente chegou 17/12 com placa "M&J CANDIDO'S" — decidido renomear o perfil GBP pra "M&J Candido's" e pedir vídeo novo | $800 recebidos até 22/08 (meses 1-4)"
 tags: [institucional-company, status]
-updated: 2026-09-12
+updated: 2026-12-17
 ---
 
 # Status — institucional-company
@@ -115,9 +115,24 @@ lista de métodos, possivelmente "queimado" pela tentativa anterior).
 
 Não enviei nada — saí da tela sem submeter, esperando o cliente gravar.
 
+### 📹 2026-12-17 — vídeo do cliente chegou, não serve; decidido mudar o nome do perfil
+
+José Renato mandou o vídeo pelo WhatsApp (17/12 18:01). Gravação contínua, mas **só 6,7 s**.
+Mostra placa impressa **"M&J CANDIDO'S – Landscape & Hardscape"** + 857-251-7967, serra Stihl,
+carrinho de mão, lâmina de neve, caminhonete sem marca e a casa/rua de relance (sem placa de rua).
+Não atende o requisito 2: o perfil está cadastrado como "M & J Masonry" e não existe nada impresso
+com esse nome.
+
+**Decisão do Ed (17/12):** renomear o perfil GBP para **"M&J Candido's"** (exatamente como na placa
+e no adesivo da caminhonete) em vez de pedir material impresso com "M & J Masonry". Site e domínio
+(`mjmasonryma.com`) continuam como estão.
+
 ### 🔜 Próximos passos (aguardando o cliente, depois o Google)
 
-1. **Cliente grava o vídeo** seguindo os 3 requisitos acima, em uma gravação contínua — repassar via mensagem
+0. **Renomear o perfil** em business.google.com (`mj_candidos@outlook.com`) → Editar perfil → Nome
+   da empresa → `M&J Candido's` (feito pelo Ed, login do cliente)
+1. **Cliente grava vídeo novo** (20–30 s, uma gravação só): placa da rua → placa "M&J CANDIDO'S" →
+   ferramentas → abrir a caminhonete. Repassar via mensagem
 2. Fazer login em business.google.com (`mj_candidos@outlook.com`) → Fazer verificação → reinformar o
    endereço de correspondência (240 Concord St #3, Rockland, MA 02370) → enviar o vídeo
 3. Verificação aprovada → **fotos** (upload manual das 8 da galeria + logo) + **horário de funcionamento** no perfil
