@@ -144,10 +144,14 @@ upload**: só tem "Comece a gravar" (gravação ao vivo pela câmera, dentro do 
 com o aviso **"Não envie vídeos pré-gravados"** e a recomendação de **1 a 2 minutos**. Parei antes de
 gravar — os vídeos do WhatsApp não servem por esse caminho.
 
-1. **Cliente grava vídeo novo AO VIVO pelo fluxo do Google** (1–2 min, não 20–30 s): no celular dele,
-   app Google Maps (ou busca "minha empresa") logado em `mj_candidos@outlook.com` → Fazer verificação →
-   Comece a gravar. Antes: (20–30 s, uma gravação só): placa da rua → placa "M&J CANDIDO'S" →
-   ferramentas → abrir a caminhonete. Repassar via mensagem
+**2026-12-23, 2ª tentativa:** cliquei em "Comece a gravar" no computador. Não abre câmera nem upload:
+aparece um **QR code** ("Conclua a verificação por vídeo no seu dispositivo móvel"), a ser lido num
+celular logado em `mj_candidos@outlook.com`. Nada foi enviado. O endereço de correspondência não fica
+salvo entre as visitas: precisa ser digitado de novo.
+
+1. **Cliente grava AO VIVO no celular dele** (1–2 min, sem cortes), logado em `mj_candidos@outlook.com`:
+   rua/placa da rua → placa "M&J CANDIDO'S" → ferramentas → abrir a caminhonete. O caminho exato das
+   telas no celular ainda não foi conferido
 2. Fazer login em business.google.com (`mj_candidos@outlook.com`) → Fazer verificação → reinformar o
    endereço de correspondência (240 Concord St #3, Rockland, MA 02370) → enviar o vídeo
 3. Verificação aprovada → **fotos** (upload manual das 8 da galeria + logo) + **horário de funcionamento** no perfil
