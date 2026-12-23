@@ -138,7 +138,15 @@ e no adesivo da caminhonete) em vez de pedir material impresso com "M & J Masonr
    empresa" na busca do Google, conta `mj_candidos@outlook.com`; aceito sem análise extra, ainda
    "não visível publicamente"). Descrição também trocada em 18/12
    ("M&J Candido's is a family-owned masonry…", resto igual)
-1. **Cliente grava vídeo novo** (20–30 s, uma gravação só): placa da rua → placa "M&J CANDIDO'S" →
+**2026-12-23 — tentativa de enviar o vídeo de 17/12:** reinformei o endereço de correspondência
+(240 Concord St #3, Rockland, MA 02370) e o único método oferecido é vídeo. Mas o fluxo **não aceita
+upload**: só tem "Comece a gravar" (gravação ao vivo pela câmera, dentro do próprio fluxo do Google),
+com o aviso **"Não envie vídeos pré-gravados"** e a recomendação de **1 a 2 minutos**. Parei antes de
+gravar — os vídeos do WhatsApp não servem por esse caminho.
+
+1. **Cliente grava vídeo novo AO VIVO pelo fluxo do Google** (1–2 min, não 20–30 s): no celular dele,
+   app Google Maps (ou busca "minha empresa") logado em `mj_candidos@outlook.com` → Fazer verificação →
+   Comece a gravar. Antes: (20–30 s, uma gravação só): placa da rua → placa "M&J CANDIDO'S" →
    ferramentas → abrir a caminhonete. Repassar via mensagem
 2. Fazer login em business.google.com (`mj_candidos@outlook.com`) → Fazer verificação → reinformar o
    endereço de correspondência (240 Concord St #3, Rockland, MA 02370) → enviar o vídeo
