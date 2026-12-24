@@ -149,6 +149,11 @@ aparece um **QR code** ("Conclua a verificação por vídeo no seu dispositivo m
 celular logado em `mj_candidos@outlook.com`. Nada foi enviado. O endereço de correspondência não fica
 salvo entre as visitas: precisa ser digitado de novo.
 
+**2026-12-24:** mensagem enviada ao José Renato (WhatsApp, 12:00) corrigindo a do dia 18: não mandar
+vídeo pronto, gravar numa chamada com o Ed lendo o QR code. Aguardando ele marcar dia e hora. Dos
+vídeos de 17/12 foram seis arquivos (três gravações em duplicata, até 8,5 s); nenhum mostra placa de
+rua nem a caminhonete sendo aberta.
+
 1. **Cliente grava AO VIVO no celular dele** (1–2 min, sem cortes), logado em `mj_candidos@outlook.com`:
    rua/placa da rua → placa "M&J CANDIDO'S" → ferramentas → abrir a caminhonete. O caminho exato das
    telas no celular ainda não foi conferido
