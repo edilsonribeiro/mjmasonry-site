@@ -1,8 +1,8 @@
 ---
 type: Project
-description: "Fase: Entrega 3 no ar desde 06/08 (lightbox + depoimentos), revisão geral final concluída em 17/08 | Entrega 2: verificação SMS falhou (checado 12/09), tentando por vídeo agora | $800 recebidos até 22/08 (meses 1-4)"
+description: "Fase: Entrega 3 no ar desde 06/08 (lightbox + depoimentos), revisão geral final concluída em 17/08 | Entrega 2: vídeo do cliente chegou 17/12 com placa "M&J CANDIDO'S" — decidido renomear o perfil GBP pra "M&J Candido's" e pedir vídeo novo | $800 recebidos até 22/08 (meses 1-4)"
 tags: [institucional-company, status]
-updated: 2026-09-12
+updated: 2026-12-28
 ---
 
 # Status — institucional-company
@@ -115,9 +115,55 @@ lista de métodos, possivelmente "queimado" pela tentativa anterior).
 
 Não enviei nada — saí da tela sem submeter, esperando o cliente gravar.
 
+### 📹 2026-12-17 — vídeo do cliente chegou, não serve; decidido mudar o nome do perfil
+
+José Renato mandou o vídeo pelo WhatsApp (17/12 18:01). Gravação contínua, mas **só 6,7 s**.
+Mostra placa impressa **"M&J CANDIDO'S – Landscape & Hardscape"** + 857-251-7967, serra Stihl,
+carrinho de mão, lâmina de neve, caminhonete sem marca e a casa/rua de relance (sem placa de rua).
+Não atende o requisito 2: o perfil está cadastrado como "M & J Masonry" e não existe nada impresso
+com esse nome.
+
+Às 18:10 ele mandou mais 2 vídeos (mesma gravação, 7,8 s, um em qualidade maior): começa na rua
+(sem placa de rua), passa pela casa e termina na placa "M&J CANDIDO'S" + ferramentas. Melhor que o
+primeiro, mas curto e sem abrir a caminhonete. Mensagem pedindo o vídeo novo de 20–30 s enviada
+pelo WhatsApp em 18/12 20:40. Vídeos guardados em `~/Projetos/mjmasonry-gbp-video/`.
+
+**Decisão do Ed (17/12):** renomear o perfil GBP para **"M&J Candido's"** (exatamente como na placa
+e no adesivo da caminhonete) em vez de pedir material impresso com "M & J Masonry". Site e domínio
+(`mjmasonryma.com`) continuam como estão.
+
 ### 🔜 Próximos passos (aguardando o cliente, depois o Google)
 
-1. **Cliente grava o vídeo** seguindo os 3 requisitos acima, em uma gravação contínua — repassar via mensagem
+0. ~~Renomear o perfil~~ ✅ **feito em 18/12** — nome agora `M&J Candido's` (salvo pelo painel "minha
+   empresa" na busca do Google, conta `mj_candidos@outlook.com`; aceito sem análise extra, ainda
+   "não visível publicamente"). Descrição também trocada em 18/12
+   ("M&J Candido's is a family-owned masonry…", resto igual)
+**2026-12-23 — tentativa de enviar o vídeo de 17/12:** reinformei o endereço de correspondência
+(240 Concord St #3, Rockland, MA 02370) e o único método oferecido é vídeo. Mas o fluxo **não aceita
+upload**: só tem "Comece a gravar" (gravação ao vivo pela câmera, dentro do próprio fluxo do Google),
+com o aviso **"Não envie vídeos pré-gravados"** e a recomendação de **1 a 2 minutos**. Parei antes de
+gravar — os vídeos do WhatsApp não servem por esse caminho.
+
+**2026-12-23, 2ª tentativa:** cliquei em "Comece a gravar" no computador. Não abre câmera nem upload:
+aparece um **QR code** ("Conclua a verificação por vídeo no seu dispositivo móvel"), a ser lido num
+celular logado em `mj_candidos@outlook.com`. Nada foi enviado. O endereço de correspondência não fica
+salvo entre as visitas: precisa ser digitado de novo.
+
+**2026-12-24:** mensagem enviada ao José Renato (WhatsApp, 12:00) corrigindo a do dia 18: não mandar
+vídeo pronto, gravar numa chamada com o Ed lendo o QR code. Aguardando ele marcar dia e hora. Dos
+vídeos de 17/12 foram seis arquivos (três gravações em duplicata, até 8,5 s); nenhum mostra placa de
+rua nem a caminhonete sendo aberta.
+
+José Renato respondeu no mesmo dia (16:18): entendeu e vai avisar o dia em que pode.
+
+**2026-12-28:** nome trocado também no site, de "M & J Masonry" para "M&J Candido's" (textos, títulos,
+descrições, JSON-LD, assunto do e-mail do formulário). Domínio mantido. **Logo** refeito com
+o mesmo símbolo e o nome novo (opção 2, escolhida pelo Ed): `logo-mj.webp` (Home/About), `logo-mj-dark.webp`
+(rodapé) e `logo-mj.png` (dados estruturados). Falta mostrar ao José Renato.
+
+1. **Cliente grava AO VIVO no celular dele** (1–2 min, sem cortes), logado em `mj_candidos@outlook.com`:
+   rua/placa da rua → placa "M&J CANDIDO'S" → ferramentas → abrir a caminhonete. O caminho exato das
+   telas no celular ainda não foi conferido
 2. Fazer login em business.google.com (`mj_candidos@outlook.com`) → Fazer verificação → reinformar o
    endereço de correspondência (240 Concord St #3, Rockland, MA 02370) → enviar o vídeo
 3. Verificação aprovada → **fotos** (upload manual das 8 da galeria + logo) + **horário de funcionamento** no perfil

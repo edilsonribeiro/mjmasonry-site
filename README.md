@@ -1,4 +1,4 @@
-# M & J Masonry — Website
+# M&J Candido's — Website
 
 Family-owned masonry and hardscape company in Rockland, MA. Built with Astro + Tailwind, deployed to GitHub Pages.
 

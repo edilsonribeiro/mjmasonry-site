@@ -14,7 +14,7 @@ status: active
 
 | Campo | Valor |
 |---|---|
-| Nome do negócio | M & J Masonry |
+| Nome do negócio | M&J Candido's (era "M & J Masonry" até 17/12/2026 — trocado pra bater com a placa/adesivo, exigência da verificação por vídeo) |
 | Categoria principal | Masonry contractor |
 | Categorias secundárias | Landscaper · Paving contractor (se disponíveis) |
 | Telefone | (857) 251-7967 |
@@ -56,7 +56,7 @@ status: active
    Indo pro **vídeo** agora (única opção que apareceu na 2ª tentativa). Requisitos exatos, tudo numa
    gravação contínua: (1) área ao redor — placas da rua/empresas vizinhas batendo com a área de
    cobertura cadastrada; (2) nome da empresa impresso em cartão/licença/veículo, exatamente
-   "M & J Masonry"; (3) equipamentos comerciais, sistema de agendamento ou veículo com a marca.
+   "M&J Candido's" (nome do perfil desde 17/12); (3) equipamentos comerciais, sistema de agendamento ou veículo com a marca.
 6. Pós-verificação: descrição, horário, serviços, fotos, ativar mensagens e Q&A — **falta**: 8 fotos da galeria + logo + horário (1 vídeo do adesivo da caminhonete já subiu, status "Pendente")
 7. Adicionar `mjmasonryma@gmail.com` como proprietário e manter o dev como gerente (Users → invite)
 
