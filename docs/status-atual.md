@@ -157,8 +157,9 @@ rua nem a caminhonete sendo aberta.
 José Renato respondeu no mesmo dia (16:18): entendeu e vai avisar o dia em que pode.
 
 **2026-12-28:** nome trocado também no site, de "M & J Masonry" para "M&J Candido's" (textos, títulos,
-descrições, JSON-LD, assunto do e-mail do formulário). Domínio mantido. ⚠️ O **logo**
-(`public/img/logo-mj.png`, rodapé, Home e About) é imagem e ainda diz "M & J MASONRY".
+descrições, JSON-LD, assunto do e-mail do formulário). Domínio mantido. **Logo** refeito com
+o mesmo símbolo e o nome novo (opção 2, escolhida pelo Ed): `logo-mj.webp` (Home/About), `logo-mj-dark.webp`
+(rodapé) e `logo-mj.png` (dados estruturados). Falta mostrar ao José Renato.
 
 1. **Cliente grava AO VIVO no celular dele** (1–2 min, sem cortes), logado em `mj_candidos@outlook.com`:
    rua/placa da rua → placa "M&J CANDIDO'S" → ferramentas → abrir a caminhonete. O caminho exato das
