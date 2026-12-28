@@ -16,12 +16,12 @@ interface Props {
 
 const {
   title,
-  description = 'M & J Masonry — Family-owned masonry and hardscape company in Rockland, MA. Stone walls, walkways, patios, steps, and more. Built by Family. Built to Last.',
+  description = "M&J Candido's — Family-owned masonry and hardscape company in Rockland, MA. Stone walls, walkways, patios, steps, and more. Built by Family. Built to Last.",
   ogImage = '/img/gallery/patio-paver-fountain.jpg',
   preloadImage,
 } = Astro.props;
 
-const fullTitle = `${title} | M & J Masonry`;
+const fullTitle = `${title} | M&J Candido's`;
 
 // Self-hosted fonts (latin subset, downloaded from Google Fonts) — avoids the
 // render-blocking fonts.googleapis.com stylesheet. Inter is a variable font
@@ -43,7 +43,7 @@ const ogImageURL = new URL(link(ogImage), Astro.site);
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'HomeAndConstructionBusiness',
-  name: 'M & J Masonry',
+  name: "M&J Candido's",
   description:
     'Family-owned masonry and hardscape company serving Rockland, MA and the South Shore. Stone walls, walkways, patios, steps, paver installation, fireplaces, and masonry repairs.',
   url: Astro.site?.toString(),
@@ -85,7 +85,7 @@ const localBusinessSchema = {
 
     <!-- Open Graph / social sharing -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="M & J Masonry" />
+    <meta property="og:site_name" content="M&J Candido's" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL} />

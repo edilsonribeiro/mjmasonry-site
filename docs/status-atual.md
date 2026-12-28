@@ -2,7 +2,7 @@
 type: Project
 description: "Fase: Entrega 3 no ar desde 06/08 (lightbox + depoimentos), revisão geral final concluída em 17/08 | Entrega 2: vídeo do cliente chegou 17/12 com placa "M&J CANDIDO'S" — decidido renomear o perfil GBP pra "M&J Candido's" e pedir vídeo novo | $800 recebidos até 22/08 (meses 1-4)"
 tags: [institucional-company, status]
-updated: 2026-12-17
+updated: 2026-12-28
 ---
 
 # Status — institucional-company
@@ -153,6 +153,12 @@ salvo entre as visitas: precisa ser digitado de novo.
 vídeo pronto, gravar numa chamada com o Ed lendo o QR code. Aguardando ele marcar dia e hora. Dos
 vídeos de 17/12 foram seis arquivos (três gravações em duplicata, até 8,5 s); nenhum mostra placa de
 rua nem a caminhonete sendo aberta.
+
+José Renato respondeu no mesmo dia (16:18): entendeu e vai avisar o dia em que pode.
+
+**2026-12-28:** nome trocado também no site, de "M & J Masonry" para "M&J Candido's" (textos, títulos,
+descrições, JSON-LD, assunto do e-mail do formulário). Domínio mantido. ⚠️ O **logo**
+(`public/img/logo-mj.png`, rodapé, Home e About) é imagem e ainda diz "M & J MASONRY".
 
 1. **Cliente grava AO VIVO no celular dele** (1–2 min, sem cortes), logado em `mj_candidos@outlook.com`:
    rua/placa da rua → placa "M&J CANDIDO'S" → ferramentas → abrir a caminhonete. O caminho exato das

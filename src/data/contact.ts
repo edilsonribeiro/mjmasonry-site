@@ -1,4 +1,4 @@
-// Contact details for M & J Masonry — change here, applies everywhere.
+// Contact details for M&J Candido's — change here, applies everywhere.
 
 export const phoneDisplay = '(857) 251-7967';
 export const phoneE164 = '+18572517967';
